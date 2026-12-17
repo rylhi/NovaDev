@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NovaDev · Únete a nuestro equipo de desarrollo</title>
+<meta name="claude:search" content="Página de captación en español para unirse a un equipo de desarrollo de software. Incluye roles abiertos, beneficios, pasos del proceso y un inicio de sesión estilo Google con Gmail seguido de un formulario de solicitud. Diseño oscuro con botones de colores brillantes tipo neón, parecido a webs de comunidades de programadores.">
+<style>
+:root{
+  --bg:#f6f7fb;--surface:#ffffff;--text:#14172b;--muted:#5b6080;--border:#dfe2f0;
+  --c1:#7c3aed;--c2:#06b6d4;--c3:#ec4899;--glow:.35;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#0a0b1a;--surface:#13152c;--text:#eef0ff;--muted:#9aa0c8;--border:#262a50;--c1:#a78bfa;--c2:#22d3ee;--c3:#f472b6;--glow:.8}
+}
+:root[data-theme="dark"]{--bg:#0a0b1a;--surface:#13152c;--text:#eef0ff;--muted:#9aa0c8;--border:#262a50;--c1:#a78bfa;--c2:#22d3ee;--c3:#f472b6;--glow:.8}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.bg-orb{position:fixed;width:520px;height:520px;border-radius:50%;filter:blur(110px);opacity:calc(var(--glow)*.35);z-index:0;pointer-events:none}
+.o1{background:var(--c1);top:-160px;left:-140px}.o2{background:var(--c2);bottom:-180px;right:-140px}
+.wrap{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--border)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{font-weight:800;font-size:1.2rem;letter-spacing:-.02em;background:linear-gradient(90deg,var(--c1),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.links{display:flex;gap:22px}.links a{color:var(--muted);text-decoration:none;font-size:.95rem}.links a:hover{color:var(--text)}
+@media(max-width:700px){.links{display:none}}
+.btn{border:0;cursor:pointer;font:inherit;font-weight:700;border-radius:12px;padding:12px 22px;color:#fff;position:relative;transition:transform .15s,box-shadow .25s;display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.btn:hover{transform:translateY(-2px) scale(1.03)}
+.btn:focus-visible{outline:2px solid var(--c2);outline-offset:3px}
+.glow-v{background:linear-gradient(135deg,#7c3aed,#c026d3);box-shadow:0 0 calc(18px*var(--glow)*2) rgba(168,85,247,var(--glow)),0 4px 14px rgba(124,58,237,.35)}
+.glow-v:hover{box-shadow:0 0 34px rgba(168,85,247,.95),0 0 70px rgba(168,85,247,.5)}
+.glow-c{background:linear-gradient(135deg,#0891b2,#22d3ee);color:#04222b;box-shadow:0 0 calc(18px*var(--glow)*2) rgba(34,211,238,var(--glow)),0 4px 14px rgba(8,145,178,.35)}
+.glow-c:hover{box-shadow:0 0 34px rgba(34,211,238,.95),0 0 70px rgba(34,211,238,.5)}
+.glow-p{background:linear-gradient(135deg,#db2777,#f472b6);box-shadow:0 0 calc(18px*var(--glow)*2) rgba(244,114,182,var(--glow)),0 4px 14px rgba(219,39,119,.35)}
+.glow-p:hover{box-shadow:0 0 34px rgba(244,114,182,.95),0 0 70px rgba(244,114,182,.5)}
+.btn-g{background:#fff;color:#2b2b2b;border:1px solid #dadce0;box-shadow:0 0 calc(16px*var(--glow)*2) rgba(66,133,244,var(--glow))}
+.btn-g:hover{box-shadow:0 0 30px rgba(66,133,244,.9),0 0 60px rgba(234,67,53,.35)}
+.btn-ghost{background:transparent;color:var(--text);border:1px solid var(--border)}
+.hero{padding:84px 0 56px;text-align:center}
+.pill{display:inline-block;padding:6px 14px;border:1px solid var(--border);border-radius:99px;color:var(--c2);font-size:.85rem;background:var(--surface);box-shadow:0 0 18px rgba(34,211,238,calc(var(--glow)*.4))}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.08;margin:20px 0 16px;letter-spacing:-.03em}
+.grad{background:linear-gradient(90deg,var(--c1),var(--c3),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:620px;margin:0 auto 30px;color:var(--muted);font-size:1.1rem}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-top:48px}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px}
+.stat b{display:block;font-size:1.8rem}
+.stat span{color:var(--muted);font-size:.9rem}
+section{padding:56px 0}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin:0 0 8px;letter-spacing:-.02em;text-align:center}
+.sub{text-align:center;color:var(--muted);margin:0 0 32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:22px;transition:transform .2s,box-shadow .3s,border-color .3s}
+.card:hover{transform:translateY(-4px);border-color:var(--c1);box-shadow:0 0 28px color-mix(in srgb,var(--c1) 45%,transparent)}
+.ico{font-size:1.8rem}.card h3{margin:10px 0 6px}.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tag{font-size:.75rem;padding:3px 10px;border-radius:99px;border:1px solid var(--border);color:var(--c2)}
+.step{counter-increment:s}
+.step::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff;font-weight:800;margin-bottom:10px;box-shadow:0 0 18px color-mix(in srgb,var(--c2) 60%,transparent)}
+.steps{counter-reset:s}
+.final{text-align:center;background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:48px 20px;box-shadow:0 0 50px color-mix(in srgb,var(--c1) 30%,transparent)}
+footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:.9rem}
+.modal{position:fixed;inset:0;background:rgba(5,6,20,.7);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+.modal.open{display:flex}
+.box{background:var(--surface);border:1px solid var(--border);border-radius:22px;width:100%;max-width:440px;padding:28px;max-height:90vh;overflow-y:auto;box-shadow:0 0 60px color-mix(in srgb,var(--c1) 45%,transparent)}
+.box h3{margin:0 0 6px;font-size:1.4rem}.box p{margin:0 0 18px;color:var(--muted);font-size:.95rem}
+label{display:block;font-size:.85rem;margin:12px 0 5px;color:var(--muted)}
+input,select,textarea{width:100%;padding:11px 13px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--text);font:inherit}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--c2);box-shadow:0 0 14px color-mix(in srgb,var(--c2) 55%,transparent)}
+.err{color:#f43f5e;font-size:.85rem;min-height:1.2em;margin-top:6px}
+.row{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}.row .btn{flex:1;justify-content:center}
+.user{display:none;align-items:center;gap:8px;font-size:.9rem}
+.av{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--c1),var(--c3));display:grid;place-items:center;color:#fff;font-weight:800}
+.ok{text-align:center}.ok .ico{font-size:3rem}
+</style>
+</head>
+<body>
+<div class="bg-orb o1"></div><div class="bg-orb o2"></div>
+
+<header><div class="wrap nav">
+  <div class="logo">⚡ NovaDev</div>
+  <nav class="links"><a href="#roles">Roles</a><a href="#beneficios">Beneficios</a><a href="#proceso">Proceso</a></nav>
+  <div>
+    <button class="btn btn-g" id="loginBtn" type="button">
+      <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9 3.5l6.7-6.7C35.6 2.4 30.2 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.8 6C12.3 13.4 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4.1 7.1-10.1 7.1-17.5z"/><path fill="#FBBC05" d="M10.4 28.8A14.5 14.5 0 0 1 9.5 24c0-1.7.3-3.3.9-4.8l-7.8-6A24 24 0 0 0 0 24c0 3.9.9 7.5 2.6 10.8l7.8-6z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.8 2.3-8.4 2.3-6.3 0-11.7-3.9-13.6-9.3l-7.8 6C6.5 42.6 14.6 48 24 48z"/></svg>
+      Iniciar sesión
+    </button>
+    <div class="user" id="userBox"><div class="av" id="av">?</div><span id="uMail"></span><button class="btn btn-ghost" style="padding:6px 12px" id="logout" type="button">Salir</button></div>
+  </div>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="pill">🚀 Estamos contratando · Remoto · Todo el mundo hispano</span>
+    <h1>Construye el futuro <span class="grad">con nosotros</span></h1>
+    <p>Somos un equipo de desarrolladores que crea apps, juegos y herramientas de código abierto. Si te apasiona programar, hay un lugar para ti.</p>
+    <div class="cta">
+      <button class="btn glow-v" data-apply type="button">✨ Unirme al equipo</button>
+      <a class="btn glow-c" href="#roles">Ver roles abiertos</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>25+</b><span>Desarrolladores</span></div>
+      <div class="stat"><b>12</b><span>Países</span></div>
+      <div class="stat"><b>40+</b><span>Proyectos lanzados</span></div>
+      <div class="stat"><b>100%</b><span>Trabajo remoto</span></div>
+    </div>
+  </div>
+
+  <section id="roles">
+    <h2>Roles <span class="grad">abiertos</span></h2>
+    <p class="sub">Elige el que mejor encaje con tu talento.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">🎨</div><h3>Frontend</h3><p>Interfaces rápidas, bonitas y accesibles.</p><div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">CSS</span></div></div>
+      <div class="card"><div class="ico">⚙️</div><h3>Backend</h3><p>APIs seguras y sistemas que escalan.</p><div class="tags"><span class="tag">Node</span><span class="tag">Python</span><span class="tag">SQL</span></div></div>
+      <div class="card"><div class="ico">📱</div><h3>Móvil</h3><p>Apps para Android e iOS con gran experiencia.</p><div class="tags"><span class="tag">Flutter</span><span class="tag">Kotlin</span><span class="tag">Swift</span></div></div>
+      <div class="card"><div class="ico">🎮</div><h3>Videojuegos</h3><p>Mecánicas, gráficos y mundos interactivos.</p><div class="tags"><span class="tag">Unity</span><span class="tag">Godot</span><span class="tag">C#</span></div></div>
+      <div class="card"><div class="ico">🤖</div><h3>IA y datos</h3><p>Modelos, automatización y análisis inteligente.</p><div class="tags"><span class="tag">Python</span><span class="tag">ML</span><span class="tag">LLMs</span></div></div>
+      <div class="card"><div class="ico">🛡️</div><h3>DevOps</h3><p>Despliegues, nube y seguridad sin dolores.</p><div class="tags"><span class="tag">Docker</span><span class="tag">AWS</span><span class="tag">CI/CD</span></div></div>
+    </div>
+  </section>
+
+  <section id="beneficios">
+    <h2>Por qué <span class="grad">unirte</span></h2>
+    <p class="sub">Aquí se crece, se aprende y se disfruta.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">🌍</div><h3>Trabaja desde donde quieras</h3><p>Horarios flexibles y equipo distribuido.</p></div>
+      <div class="card"><div class="ico">📚</div><h3>Aprendizaje continuo</h3><p>Mentorías, revisiones de código y presupuesto para cursos.</p></div>
+      <div class="card"><div class="ico">💎</div><h3>Proyectos reales</h3><p>Tu código lo usan miles de personas.</p></div>
+      <div class="card"><div class="ico">🤝</div><h3>Comunidad cercana</h3><p>Sin burocracia: ideas, retos y buen ambiente.</p></div>
+    </div>
+  </section>
+
+  <section id="proceso">
+    <h2>Así es el <span class="grad">proceso</span></h2>
+    <p class="sub">Cuatro pasos y estás dentro.</p>
+    <div class="grid steps">
+      <div class="card step"><h3>Inicia sesión</h3><p>Entra con tu cuenta de Gmail.</p></div>
+      <div class="card step"><h3>Cuéntanos de ti</h3><p>Completa el formulario con tu rol y stack.</p></div>
+      <div class="card step"><h3>Reto técnico</h3><p>Un ejercicio corto y divertido.</p></div>
+      <div class="card step"><h3>¡Bienvenido!</h3><p>Te asignamos proyecto y mentor.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="final">
+      <h2>¿Listo para <span class="grad">programar con nosotros</span>?</h2>
+      <p class="sub">Tu próxima gran aventura empieza con un clic.</p>
+      <button class="btn glow-p" data-apply type="button">🔥 Enviar mi solicitud</button>
+    </div>
+  </section>
+</main>
+<footer class="wrap">© 2026 NovaDev · Hecho con ♥ por desarrolladores para desarrolladores</footer>
+
+<div class="modal" id="mLogin" role="dialog" aria-modal="true" aria-labelledby="tLogin">
+  <div class="box">
+    <h3 id="tLogin">Inicia sesión con Google</h3>
+    <p>Usa tu cuenta de Gmail para continuar con tu solicitud.</p>
+    <label for="mail">Correo de Gmail</label>
+    <input id="mail" type="email" placeholder="tunombre@gmail.com" autocomplete="email">
+    <div class="err" id="eLogin"></div>
+    <div class="row"><button class="btn btn-ghost" data-close type="button">Cancelar</button><button class="btn glow-c" id="doLogin" type="button">Continuar</button></div>
+  </div>
+</div>
+
+<div class="modal" id="mForm" role="dialog" aria-modal="true" aria-labelledby="tForm">
+  <div class="box">
+    <div id="formView">
+      <h3 id="tForm">Tu solicitud</h3>
+      <p>Cuéntanos un poco sobre ti.</p>
+      <label for="nom">Nombre completo</label><input id="nom" type="text" placeholder="Tu nombre">
+      <label for="rol">Rol que te interesa</label>
+      <select id="rol"><option>Frontend</option><option>Backend</option><option>Móvil</option><option>Videojuegos</option><option>IA y datos</option><option>DevOps</option></select>
+      <label for="nivel">Experiencia</label>
+      <select id="nivel"><option>Junior (0–2 años)</option><option>Semi-senior (2–5 años)</option><option>Senior (+5 años)</option></select>
+      <label for="gh">GitHub o portafolio</label><input id="gh" type="text" placeholder="github.com/tuusuario">
+      <label for="msg">¿Por qué quieres unirte?</label><textarea id="msg" rows="3"></textarea>
+      <div class="err" id="eForm"></div>
+      <div class="row"><button class="btn btn-ghost" data-close type="button">Cerrar</button><button class="btn glow-v" id="send" type="button">Enviar 🚀</button></div>
+    </div>
+    <div class="ok" id="okView" hidden>
+      <div class="ico">🎉</div><h3>¡Solicitud enviada!</h3>
+      <p>Gracias, <b id="okName"></b>. Te escribiremos a <b id="okMail"></b> muy pronto.</p>
+      <div class="row"><button class="btn glow-c" data-close type="button">Genial</button></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var user=null;
+  try{var s=localStorage.getItem("novadev_user");if(s)user=JSON.parse(s)}catch(e){}
+  function renderUser(){
+    $("loginBtn").style.display=user?"none":"inline-flex";
+    $("userBox").style.display=user?"flex":"none";
+    if(user){$("uMail").textContent=user.email;$("av").textContent=user.email.charAt(0).toUpperCase()}
+  }
+  function open(id){$(id).classList.add("open")}
+  function closeAll(){document.querySelectorAll(".modal").forEach(function(m){m.classList.remove("open")})}
+  function apply(){
+    $("formView").hidden=false;$("okView").hidden=true;
+    open(user?"mForm":"mLogin");
+  }
+  $("loginBtn").onclick=function(){open("mLogin")};
+  document.querySelectorAll("[data-apply]").forEach(function(b){b.onclick=apply});
+  document.querySelectorAll("[data-close]").forEach(function(b){b.onclick=closeAll});
+  document.querySelectorAll(".modal").forEach(function(m){m.addEventListener("click",function(e){if(e.target===m)closeAll()})});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")closeAll()});
+  $("doLogin").onclick=function(){
+    var v=$("mail").value.trim().toLowerCase();
+    if(!/^[a-z0-9._%+-]+@gmail\.com$/.test(v)){$("eLogin").textContent="Introduce un correo válido de Gmail (@gmail.com).";return}
+    $("eLogin").textContent="";
+    user={email:v};
+    try{localStorage.setItem("novadev_user",JSON.stringify(user))}catch(e){}
+    renderUser();closeAll();open("mForm");
+  };
+  $("logout").onclick=function(){
+    user=null;try{localStorage.removeItem("novadev_user")}catch(e){}
+    renderUser();
+  };
+  $("send").onclick=function(){
+    var n=$("nom").value.trim();
+    if(n.length<2){$("eForm").textContent="Escribe tu nombre completo.";return}
+    if(!$("msg").value.trim()){$("eForm").textContent="Cuéntanos por qué quieres unirte.";return}
+    $("eForm").textContent="";
+    $("okName").textContent=n;$("okMail").textContent=user?user.email:"";
+    $("formView").hidden=true;$("okView").hidden=false;
+  };
+  renderUser();
+})();
+</script>
+</body>
+</html>
